@@ -47,9 +47,9 @@
 
 <h3>Beatiful picture of my city, Riga <img src="https://cdn-icons-png.flaticon.com/512/317/317225.png" width="20px"></h3>
 
-<img src=""/>
+<img src="https://images.unsplash.com/photo-1710074844195-0a901688ba51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0MTI1MjZ8MHwxfHNlYXJjaHwyMnx8cmlnYXxlbnwwfHx8fDE3OTc1MjkzMjl8MA&ixlib=rb-4.1.0&q=80&w=400"/>
 
-<p>Photo by <a href=""></a> on <a href="https://unsplash.com/">Unsplash</a></p>
+<p>Photo by <a href="https://unsplash.com/@hbsun2013">hbsun2013</a> on <a href="https://unsplash.com/">Unsplash</a></p>
 <br/>
 
 <p>
@@ -63,4 +63,4 @@
 </p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 12 hours</b>!<br/>Last generate: Thursday 17 December 2026 at 06:51:39<br /></p>
+<p align="center">This <i>README</i> file is generated <b>every 12 hours</b>!<br/>Last generate: Thursday 17 December 2026 at 19:42:09<br /></p>
